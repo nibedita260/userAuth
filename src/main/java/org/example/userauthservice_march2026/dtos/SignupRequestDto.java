@@ -7,7 +7,7 @@ import lombok.Setter;
 @Getter
 public class SignupRequestDto {
     private String name;
-    private String emailId;
+    private String email;
     private String password;
     private String phoneNumber;
 }
